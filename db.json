@@ -1,0 +1,41 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "joão",
+      "email": "joao@email.com",
+      "senha": "2joão5"
+    },
+    {
+      "id": "2",
+      "nome": "Maria",
+      "email": "maria@email.com",
+      "senha": "Maria30"
+    },
+    {
+      "id": "WxQ2sS5fa3Y",
+      "nome": "clenison",
+      "email": "clenison@gmail.com",
+      "senha": "123456"
+    },
+    {
+      "id": "GTQ7ScffHfg",
+      "nome": "Lula Inacio",
+      "email": "Esquerda@gmail.com",
+      "senha": "12345678"
+    },
+    {
+      "id": "SGwTiTJeRwo",
+      "nome": "Eloah",
+      "email": "",
+      "senha": ""
+    },
+    {
+      "id": "ESPjhWJEJ9I",
+      "nome": "clenison",
+      "email": "amarDeMais@gmail.com",
+      "senha": null
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
